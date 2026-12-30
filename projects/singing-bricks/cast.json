@@ -1,0 +1,122 @@
+{
+  "jude": {
+    "skin": "#f2ceb0",
+    "hair": {
+      "style": "sidePart",
+      "color": "#1b1614"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "varsity",
+        "color": "#8e2c2a",
+        "strip": "#f0dfc8",
+        "trim": "#182428"
+      },
+      "sleeves": {
+        "color": "#8e2c2a",
+        "length": 1,
+        "cuff": "#f0dfc8"
+      },
+      "legs": {
+        "color": "#283630",
+        "length": 1,
+        "shoes": "#18181e"
+      }
+    },
+    "scarf": "#2a8478"
+  },
+  "anya": {
+    "skin": "#d49d74",
+    "hair": {
+      "style": "bun",
+      "color": "#b88442"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "coat",
+        "color": "#9e6828",
+        "trim": "#e4d29c"
+      },
+      "sleeves": {
+        "color": "#9e6828",
+        "length": 1,
+        "cuff": "#e4d29c"
+      },
+      "legs": {
+        "color": "#34322e",
+        "length": 1,
+        "shoes": "#2a1e16"
+      }
+    }
+  },
+  "grandpamack": {
+    "skin": "#9c6642",
+    "hair": {
+      "style": "bald",
+      "color": "#d4d8de"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "coat",
+        "color": "#2e5648",
+        "trim": "#f0dfc8"
+      },
+      "sleeves": {
+        "color": "#2e5648",
+        "length": 1,
+        "cuff": "#f0dfc8"
+      },
+      "legs": {
+        "color": "#262c3a",
+        "length": 1,
+        "shoes": "#1a1e1a"
+      }
+    }
+  },
+  "giles": {
+    "skin": "#eec29a",
+    "hair": {
+      "style": "sidePart",
+      "color": "#3b2316"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "plain",
+        "color": "#944c26"
+      },
+      "sleeves": {
+        "color": "#944c26",
+        "length": 1
+      },
+      "legs": {
+        "color": "#283630",
+        "length": 1,
+        "shoes": "#1c1614"
+      }
+    }
+  },
+  "tessa2": {
+    "skin": "#f2ceb0",
+    "hair": {
+      "style": "bob",
+      "color": "#d6c278"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "stripes",
+        "color": "#b85830",
+        "color2": "#f0dfc8",
+        "bands": 4
+      },
+      "sleeves": {
+        "color": "#b85830",
+        "length": 0.7
+      },
+      "legs": {
+        "color": "#34322e",
+        "length": 1,
+        "shoes": "#241a14"
+      }
+    }
+  }
+}
